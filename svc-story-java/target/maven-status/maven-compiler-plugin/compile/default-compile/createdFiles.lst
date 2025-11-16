@@ -1,0 +1,6 @@
+com\creatorverse\config\CorsConfig.class
+com\creatorverse\controller\StoryController.class
+com\creatorverse\service\StoryService.class
+com\creatorverse\StoryServiceApplication.class
+com\creatorverse\repository\StoryRepository.class
+com\creatorverse\model\Story.class
