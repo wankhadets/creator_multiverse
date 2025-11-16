@@ -2,8 +2,9 @@ services:
   - type: web
     name: creator-multiverse-frontend
     runtime: node
-    buildCommand: cd frontend-marketing && npm install && npm run build
-    startCommand: cd frontend-marketing && npm start
+    rootDir: frontend-marketing
+    buildCommand: npm ci && npm run build
+    startCommand: npm start
     envVars:
       - key: NEXT_PUBLIC_API_BASE_URL
         value: http://localhost:8080
